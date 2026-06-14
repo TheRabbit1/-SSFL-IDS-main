@@ -1,0 +1,31 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local data and large artifacts
+data/
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.rar
+*.pdf
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.pickle
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
+
+# Temporary office lock files
+~$*
